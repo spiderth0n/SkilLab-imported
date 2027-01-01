@@ -1,0 +1,99 @@
+{
+  "slug": "alethe-orchestrate-skill",
+  "full_name": "Kc1t/alethe-orchestrate-skill",
+  "status": "passed",
+  "threshold": 80.0,
+  "target": 100.0,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "applied_blocks": [
+    "full-example-reply"
+  ],
+  "before": {
+    "alone_min": 91.67,
+    "alone_mean": 91.67,
+    "alone_samples": [
+      91.67,
+      91.67,
+      91.67
+    ],
+    "chain_min": 91.67,
+    "chain_mean": 91.67,
+    "chain_samples": [
+      91.67,
+      91.67,
+      91.67
+    ],
+    "fails": [
+      "has-next-options"
+    ]
+  },
+  "after": {
+    "alone_min": 83.33,
+    "alone_mean": 88.89,
+    "alone_samples": [
+      100.0,
+      83.33,
+      83.33
+    ],
+    "chain_min": 100.0,
+    "chain_mean": 100.0,
+    "chain_samples": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "fails": [
+      "judge-actionable"
+    ]
+  },
+  "verification_runs": [
+    {
+      "run": 1,
+      "alone_min": 83.33,
+      "chain_min": 100.0,
+      "passed": true
+    },
+    {
+      "run": 2,
+      "alone_min": 83.33,
+      "chain_min": 100.0,
+      "passed": true
+    }
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "block": "baseline",
+      "alone_min": 91.67,
+      "chain_min": 91.67,
+      "combined_min": 91.67,
+      "fails": [
+        "has-next-options"
+      ]
+    },
+    {
+      "iteration": 1,
+      "block": "output-contract",
+      "alone_min": 91.67,
+      "chain_min": 91.67,
+      "combined_min": 91.67,
+      "fails": [
+        "has-next-options"
+      ]
+    },
+    {
+      "iteration": 2,
+      "block": "full-example-reply",
+      "alone_min": 100.0,
+      "chain_min": 100.0,
+      "combined_min": 100.0,
+      "fails": []
+    }
+  ]
+}

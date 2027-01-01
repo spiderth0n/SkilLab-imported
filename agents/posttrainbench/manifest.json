@@ -1,0 +1,17 @@
+{
+  "slug": "posttrainbench",
+  "full_name": "aisa-group/PostTrainBench",
+  "html_url": "https://github.com/aisa-group/PostTrainBench",
+  "author": "aisa-group",
+  "license_spdx": "MIT",
+  "commit_sha": "69d46d1511f765478b393fd4cda7c5c87a787433",
+  "default_branch": "main",
+  "description": "",
+  "entrypoints": [],
+  "tools": [
+    "posttrainbench_info",
+    "posttrainbench_plan",
+    "posttrainbench_run"
+  ],
+  "wrapper_license": "MIT"
+}

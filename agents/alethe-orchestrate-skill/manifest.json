@@ -1,0 +1,17 @@
+{
+  "slug": "alethe-orchestrate-skill",
+  "full_name": "Kc1t/alethe-orchestrate-skill",
+  "html_url": "https://github.com/Kc1t/alethe-orchestrate-skill",
+  "author": "Kc1t",
+  "license_spdx": "MIT",
+  "commit_sha": "bcc53a604edafdcbf41973e6690af889f85c919a",
+  "default_branch": "main",
+  "description": "",
+  "entrypoints": [],
+  "tools": [
+    "alethe_orchestrate_skill_info",
+    "alethe_orchestrate_skill_plan",
+    "alethe_orchestrate_skill_run"
+  ],
+  "wrapper_license": "MIT"
+}

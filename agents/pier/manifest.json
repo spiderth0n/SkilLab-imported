@@ -1,0 +1,19 @@
+{
+  "slug": "pier",
+  "full_name": "datacurve-ai/pier",
+  "html_url": "https://github.com/datacurve-ai/pier",
+  "author": "datacurve-ai",
+  "license_spdx": "Apache-2.0",
+  "commit_sha": "b26211ed2bbee6d145f6b8c5b80e39f18b296f08",
+  "default_branch": "main",
+  "description": "",
+  "entrypoints": [
+    "pier -> pier.cli.main:app"
+  ],
+  "tools": [
+    "pier_info",
+    "pier_plan",
+    "pier_run"
+  ],
+  "wrapper_license": "MIT"
+}

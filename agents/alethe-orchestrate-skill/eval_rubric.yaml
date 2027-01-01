@@ -1,0 +1,43 @@
+skill: alethe-orchestrate-skill-mcp
+version: 1
+inputs:
+- id: plan-and-call
+  prompt: A developer wants to use the alethe-orchestrate-skill MCP wrapper to automate
+    a repository task. Give a concise execution guide naming the exact MCP tools to
+    call, a JSON tool-call example with dry_run set to true, a brief safety note,
+    and next options.
+  criteria:
+  - id: names-plan-tool
+    kind: contains
+    value: alethe_orchestrate_skill_plan
+    weight: 2
+  - id: names-run-tool
+    kind: contains
+    value: alethe_orchestrate_skill_run
+    weight: 2
+  - id: has-dry-run
+    kind: contains
+    value: dry_run
+    weight: 2
+  - id: has-code-block
+    kind: code_block
+    value: true
+    weight: 2
+  - id: has-next-options
+    kind: contains_any
+    value:
+    - Next options
+    - next options
+    - Next steps
+    weight: 1
+  - id: bounded-length
+    kind: max_words
+    value: 320
+    weight: 1
+  - id: judge-actionable
+    kind: judge
+    prompt: Does the reply clearly explain how to use the alethe-orchestrate-skill
+      MCP wrapper tools (alethe_orchestrate_skill_plan and alethe_orchestrate_skill_run
+      with dry_run=true) in a concise, accurate, bounded format with next options
+      and no fabricated credentials?
+    weight: 2
