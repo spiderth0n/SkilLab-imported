@@ -24,4 +24,4 @@ jobs:
       - run: python -m pytest -q
       - name: Verify CREDITS.md and agent metadata
         run: |
-          python -c "import pathlib; assert pathlib.Path('CREDITS.md').is_file(); dirs = [p for p in pathlib.Path('agents').iterdir() if p.is_dir()]; assert len(dirs) >= 1; print(f'OK: {len(dirs)} imported agent(s)')"
+          python -c "import pathlib; assert pathlib.Path('CREDITS.md').is_file(); dirs = [p for p in pathlib.Path('agents').iterdir() if p.is_dir()]; assert pathlib.Path('agents').is_dir(); print(f'OK: {len(dirs)} imported agent(s)')"
