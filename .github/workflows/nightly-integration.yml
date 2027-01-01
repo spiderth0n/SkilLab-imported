@@ -1,0 +1,27 @@
+name: Nightly & Integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "30 20 * * *"  # 02:00 IST nightly
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integration:
+    name: integration & nightly (agents + credits)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest
+      - run: python -m pytest -q
+      - name: Verify CREDITS.md and agent metadata
+        run: |
+          python -c "import pathlib; assert pathlib.Path('CREDITS.md').is_file(); dirs = [p for p in pathlib.Path('agents').iterdir() if p.is_dir()]; assert len(dirs) >= 1; print(f'OK: {len(dirs)} imported agent(s)')"
